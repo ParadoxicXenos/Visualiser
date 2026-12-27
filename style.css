@@ -1,0 +1,14 @@
+body {
+  background-color: #1e1e22;
+}
+input[type="file"] {
+  color: white; 
+}
+.inputandshi{
+    display: flex;
+    flex-direction: column;
+}
+.mainshi{
+    display: flex;
+    flex-direction: row;
+}
